@@ -27,7 +27,7 @@ Usa el comando `git commit`
 
 Imagenes:
 
-![Texto Alternativo](https://www.xataka.com/videojuegos/call-of-duty-juego-enorme-muy-pesado-activision-al-fin-va-a-ponerle-remedio-a-descargas-eternas)
+![Texto Alternativo](https://www.ilikewallpaper.net/iphone/game/Wallpapers)
 
 ![Logo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsOP-z_dd9FITR4ifN33_F2PN-msaCmlUbOA&s)
 
